@@ -39,7 +39,8 @@ import {
   solarizedLight,
   ayuLight,
   everforestLight,
-  rosePineDawn
+  rosePineDawn,
+  greenEyeLight
 } from './themeColor'
 import { isLinux } from './index'
 
@@ -201,6 +202,9 @@ export const addThemeStyle = (theme) => {
       break
     case 'rose-pine-dawn':
       themeStyleEle.innerHTML = patchTheme(rosePineDawn())
+      break
+    case 'green-eye-light':
+      themeStyleEle.innerHTML = patchTheme(greenEyeLight())
       break
     default:
       break

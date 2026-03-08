@@ -102,6 +102,15 @@ export default function (userPreference) {
           actions.selectTheme('ulysses')
         }
       },
+      {
+        label: t('menu.theme.greenEyeLight'),
+        type: 'radio',
+        id: 'green-eye-light',
+        checked: theme === 'green-eye-light',
+        click (menuItem, browserWindow) {
+          actions.selectTheme('green-eye-light')
+        }
+      },
       { type: 'separator' },
       // Dark Themes (alphabetical)
       {

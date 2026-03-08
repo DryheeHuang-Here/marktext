@@ -705,6 +705,8 @@ export const getCommandsWithDescriptions = async () => {
             subcommand.description = t('theme.oneDark')
           } else if (value === 'ulysses') {
             subcommand.description = t('theme.ulyssesLight')
+          } else if (value === 'green-eye-light') {
+            subcommand.description = t('theme.greenEyeLight')
           }
         }
       }

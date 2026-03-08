@@ -1,0 +1,29 @@
+/* Side bar background color */
+.side-bar {
+  background: #f8f8f8 !important;
+}
+/* Editor title bar background color */
+.title-bar-editor-bg  {
+  background: #cfe8cc !important;
+}
+/* Recent files and projects background color */
+.recent-files-projects  {
+  background: #cfe8cc !important;
+}
+/* Editor tabs background color */
+.editor-tabs  {
+  background: #cfe8cc !important;
+  border-bottom: 1px solid #b0b1b7 !important;
+}
+/* Editor background color */
+.ag-show-quick-insert-hint {
+  background: #cfe8cc !important;
+}
+/* Plain text color */
+.ag-plain-text{
+  color: #333333 !important;
+}
+/* Code block background color */
+.ag-fence-code {
+  background: #f8f8f8 !important;
+}
